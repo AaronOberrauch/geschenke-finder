@@ -3557,5 +3557,71 @@ window.PRODUCTS = [
       "Passt in Tasche oder Rucksack",
       "Praktisch für Ausflüge"
     ]
+  },
+  {
+    "title": "Katzen-Kletterwand-Set",
+    "query": "Katzen Kletterwand Set Wandmontage",
+    "emoji": "🧗",
+    "category": "pets",
+    "budget": "50to150",
+    "recipients": [
+      "household"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Für Kletterkatzen",
+    "highlights": [
+      "Mehrere Stufen für die Wand",
+      "Spart Platz am Boden",
+      "Aussichtsplatz für die Katze"
+    ]
+  },
+  {
+    "title": "Tasse mit Katzenmotiv",
+    "query": "Tasse Katze lustig Geschenk",
+    "emoji": "😺",
+    "category": "fun",
+    "budget": "under15",
+    "recipients": [
+      "household",
+      "teenager",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "wichteln",
+      "nikolaus",
+      "geburtstag"
+    ],
+    "badge": "Für Katzenfans",
+    "highlights": [
+      "Für Kaffee, Tee und Kakao",
+      "Witziges Katzenmotiv",
+      "Kleines Geschenk mit Bezug"
+    ]
+  },
+  {
+    "title": "Gleitscheiben für Home-Workout",
+    "query": "Gleitscheiben Fitness Sliders",
+    "emoji": "🥏",
+    "category": "sport",
+    "budget": "under15",
+    "recipients": [
+      "household",
+      "teenager"
+    ],
+    "occasions": [
+      "weihnachten",
+      "wichteln",
+      "geburtstag"
+    ],
+    "badge": "Fürs Training zu Hause",
+    "highlights": [
+      "Für Teppich und glatte Böden",
+      "Klein und leicht zu verstauen",
+      "Übungen mit eigenem Körpergewicht"
+    ]
   }
 ];

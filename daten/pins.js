@@ -2007,5 +2007,107 @@ window.PINS = [
       "Wellness-Geschenkset",
       "Aroma-Diffuser"
     ]
+  },
+  {
+    "id": "2026-11-29-geschenke-fuer-katzenbesitzer",
+    "datum": "2026-11-29",
+    "titel": "Geschenke für Katzenbesitzer: Ideen für Katzenfans und ihre Stubentiger",
+    "beschreibung": "Du suchst Geschenke für Katzenbesitzer oder ein Weihnachtsgeschenk für Katzenliebhaber? Eine Kletterwand, ein Trinkbrunnen, ein Fummelbrett oder eine Heizungsliege machen Katze und Mensch glücklich. Alle Ideen nach Budget sortiert findest du auf der Seite. #katzenliebe #geschenkefürkatzenbesitzer #katzen #werbung",
+    "emoji": "🐱",
+    "seite": "geschenke-fuer-katzenbesitzer",
+    "filter": {},
+    "design": "d",
+    "foto": "katze sofa decke",
+    "produkte": [
+      "Katzen-Kletterwand-Set",
+      "Katzen-Trinkbrunnen",
+      "Fummelbrett für Katzen",
+      "Heizungsliege für Katzen",
+      "Katzen-Fensterliege",
+      "Tasse mit Katzenmotiv"
+    ],
+    "foto_id": 2566613
+  },
+  {
+    "id": "2026-11-29-home-workout-geschenke-ueber-150",
+    "datum": "2026-11-29",
+    "titel": "Home Workout Geschenke über 150 €: Ideen zum Merken vor dem Cyber Monday",
+    "beschreibung": "Du suchst ein großes Fitness-Geschenk für zuhause, vielleicht als Gemeinschaftsgeschenk zu Weihnachten? Ein Rudergerät, ein Heimtrainer-Fahrrad oder ein klappbares Walking Pad bringen das Training ins Wohnzimmer. Alle Home-Workout-Geschenke nach Budget findest du auf der Seite. #homeworkout #fitnessgeschenke #weihnachtsgeschenke #werbung",
+    "emoji": "🚣",
+    "seite": "home-training-geschenke",
+    "filter": {
+      "budget": "over150"
+    },
+    "design": "d",
+    "foto": "wohnzimmer sport training",
+    "produkte": [
+      "Rudergerät",
+      "Heimtrainer-Fahrrad",
+      "Walking Pad (Laufband klappbar)"
+    ],
+    "foto_id": 498256
+  },
+  {
+    "id": "2026-11-29-geschenke-fuer-teenager-kreativ",
+    "datum": "2026-11-29",
+    "titel": "Geschenke für Teenager: kreative Ideen zum Basteln, Malen und Spielen",
+    "beschreibung": "Du suchst ein Weihnachtsgeschenk für Teenager, das nicht schon wieder ein Bildschirm ist? Ein Handlettering-Set, ein Bullet-Journal, ein Klemmbaustein-Set oder ein Kartenspiel für Partys bringen kreative Abwechslung. Alle Geschenke für Teenager nach Budget findest du auf der Seite. #geschenkefürteenager #weihnachtsgeschenke #kreativ #werbung",
+    "emoji": "🎨",
+    "seite": "geschenke-fuer-teenager",
+    "filter": {
+      "category": "fun"
+    },
+    "design": "b",
+    "produkte": [
+      "Handlettering-Set",
+      "Bullet-Journal-Notizbuch",
+      "Klemmbaustein-Set",
+      "Kartenspiel für Partys",
+      "Diamond-Painting-Set",
+      "Malset im Koffer"
+    ]
+  },
+  {
+    "id": "2026-11-29-wichtelgeschenke-fuer-kollegen-lustig",
+    "datum": "2026-11-29",
+    "titel": "Wichtelgeschenke für Kollegen: lustige Kleinigkeiten unter 15 €",
+    "beschreibung": "Die Wichtelrunde im Büro steht an und dir fehlt noch eine Idee? Ein lustiges Wichtelgeschenk für Kollegen wie eine Tasse mit Katzenmotiv, ein Kartenspiel für Partys oder ein Puzzle sorgt für gute Laune. Alle Wichtelgeschenke unter 15 € findest du auf der Seite. #wichteln #wichtelgeschenke #wichtelnimbüro #werbung",
+    "emoji": "🎁",
+    "seite": "wichtelgeschenke-unter-15-euro",
+    "filter": {
+      "category": "fun"
+    },
+    "design": "d",
+    "foto": "büro weihnachten",
+    "produkte": [
+      "Tasse mit Katzenmotiv",
+      "Kartenspiel für Partys",
+      "Puzzle 1000 Teile",
+      "Bullet-Journal-Notizbuch",
+      "Gesprächskarten für Paare",
+      "Briefpapier-Set"
+    ],
+    "foto_id": 2887333
+  },
+  {
+    "id": "2026-11-29-weihnachtsgeschenke-kueche-bis-150",
+    "datum": "2026-11-29",
+    "titel": "Weihnachtsgeschenke für die Küche bis 150 €: Ideen zum Merken in der Black Week",
+    "beschreibung": "Du suchst ein Weihnachtsgeschenk für Hobbyköche oder Kaffeeliebhaber, das lange genutzt wird? Ein Gusseisentopf, ein Raclette-Grill oder ein Wasserkocher mit Temperaturwahl passen gut unter den Baum. Alle Weihnachtsgeschenke nach Budget sortiert findest du auf der Seite. #weihnachtsgeschenke #küche #geschenkideen #werbung",
+    "emoji": "🍲",
+    "seite": "weihnachtsgeschenke",
+    "filter": {
+      "category": "kitchen",
+      "budget": "50to150"
+    },
+    "design": "c",
+    "produkte": [
+      "Gusseisentopf mit Deckel",
+      "Raclette-Grill",
+      "Wasserkocher mit Temperaturwahl",
+      "Brotbackautomat",
+      "Sous-Vide-Garer",
+      "Heißluftfritteuse"
+    ]
   }
 ];

@@ -1048,5 +1048,77 @@ window.PAGES = [
       ]
     },
     "foto_id": 1280525
+  },
+  {
+    "slug": "geschenke-fuer-katzenbesitzer",
+    "titel": "Geschenke für Katzenbesitzer: Ideen für Katzenfans und ihre Stubentiger",
+    "kurztitel": "Für Katzenbesitzer",
+    "emoji": "🐱",
+    "anlass": "geburtstag",
+    "monate": [],
+    "beschreibung": "Geschenke für Katzenbesitzer: Kletterwand, Trinkbrunnen, Fummelbrett, Fensterliege und Katzentasse – Ideen für Katzenfans, nach Budget sortiert.",
+    "intro": "Für alle, deren Sofa eigentlich der Katze gehört. Hier findest du Ideen, über die sich Katzenbesitzer freuen – und meist auch ihr Stubentiger.",
+    "filter": {},
+    "foto": "katze sofa decke",
+    "produkte": [
+      "Katzen-Kletterwand-Set",
+      "Katzen-Kratzbaum",
+      "Katzen-Trinkbrunnen",
+      "Fummelbrett für Katzen",
+      "Heizungsliege für Katzen",
+      "Katzen-Fensterliege",
+      "Katzenhöhle zum Kuscheln",
+      "Interaktives Katzenspielzeug",
+      "Spielkissen mit Katzenminze",
+      "Kratzbrett aus Wellpappe",
+      "Erhöhter Katzennapf aus Keramik",
+      "Tasse mit Katzenmotiv"
+    ],
+    "ratgeber": {
+      "titel": "Ratgeber: Geschenke für Katzenbesitzer",
+      "abschnitte": [
+        {
+          "ueberschrift": "Für die Katze oder für den Menschen?",
+          "text": "Bei Geschenken für Katzenbesitzer gibt es zwei Wege: Du schenkst etwas, das die Katze benutzt, oder etwas, das den Menschen an seine Katze erinnert. Beides kommt gut an. Viele Katzenhalter freuen sich sogar mehr über ein neues Spielzeug für ihren Liebling als über ein Geschenk für sich selbst, weil sie dann zusehen können, wie die Katze es erkundet.\n\nWenn du die Katze nicht kennst, frag vorher kurz nach: Lebt sie nur in der Wohnung oder geht sie auch nach draußen? Ist sie eher verspielt oder ein gemütlicher Sofa-Typ? Eine junge Wohnungskatze braucht Beschäftigung und Klettermöglichkeiten, eine ältere Katze freut sich eher über einen warmen, ruhigen Liegeplatz."
+        },
+        {
+          "ueberschrift": "Beschäftigung, Kletterplätze und Lieblingsorte",
+          "text": "Wohnungskatzen langweilen sich schnell. Ein Fummelbrett, bei dem die Katze Trockenfutter aus kleinen Mulden angeln muss, oder ein interaktives Spielzeug bringt Abwechslung in den Tag. Ein Spielkissen mit Katzenminze ist eine kleine Idee unter 15 € – aber nicht jede Katze reagiert auf Katzenminze, das ist ganz normal.\n\nKatzen sind gern oben und haben den Überblick. Eine Kletterwand oder ein Kratzbaum schafft neue Wege durch die Wohnung. Kläre bei der Kletterwand vorher, ob gebohrt werden darf, denn in Mietwohnungen ist das nicht immer erwünscht. Eine Fensterliege oder eine Heizungsliege wird im Winter schnell zum Lieblingsplatz, weil Katzen Wärme und den Blick nach draußen lieben."
+        },
+        {
+          "ueberschrift": "Kleine Geschenke und typische Fehler",
+          "text": "Für Kollegen oder Freunde mit Katze passt oft eine Tasse mit Katzenmotiv oder ein Kratzbrett aus Wellpappe – beides ist günstig und wird selten doppelt verschenkt. Zum Wichteln oder für den Nikolausstiefel sind das gute Kleinigkeiten.\n\nTypische Fehler sind Futter und Leckerlis ohne Absprache, denn viele Katzen vertragen nur bestimmte Sorten. Auch große Möbel wie ein Kratzbaum sollten zur Wohnung passen – miss im Zweifel nach oder frag, wo er stehen soll. Und schenke nie eine Katze als Überraschung: Ein Tier ist eine Entscheidung für viele Jahre, die jeder selbst treffen sollte."
+        }
+      ],
+      "produkttexte": {
+        "Katzen-Kletterwand-Set": "Für Wohnungskatzen, die gern klettern und von oben auf alles herabschauen. Die Stufen an der Wand schaffen neue Wege, ohne Platz auf dem Boden zu brauchen.",
+        "Katzen-Trinkbrunnen": "Viele Katzen trinken lieber aus fließendem Wasser als aus einem Napf. Ein Trinkbrunnen ist ein praktisches Geschenk für Halter, die schon alles andere haben.",
+        "Fummelbrett für Katzen": "Bringt Beschäftigung in den Alltag von Wohnungskatzen: Sie angeln Trockenfutter aus kleinen Mulden und Röhren. Schön für Katzen, die sonst schnell gelangweilt sind.",
+        "Heizungsliege für Katzen": "Wird einfach an den Heizkörper gehängt und ist im Winter ein warmer Lieblingsplatz. Passt gut zu Katzen, die sich gern auf der Fensterbank über der Heizung zusammenrollen.",
+        "Katzen-Fensterliege": "Für Katzen, die stundenlang Vögel und Passanten beobachten. Die Liege gibt ihnen einen bequemen Platz direkt am Fenster.",
+        "Spielkissen mit Katzenminze": "Eine kleine Idee unter 15 €, die gut in den Nikolausstiefel oder in eine Wichtelrunde passt. Viele Katzen schmusen, rollen und kicken damit begeistert.",
+        "Erhöhter Katzennapf aus Keramik": "Ein schöner Napf, der etwas höher steht und auch in der Küche gut aussieht. Ein Geschenk für Katzenbesitzer, die Wert auf schöne Dinge legen.",
+        "Tasse mit Katzenmotiv": "Das Geschenk für den Menschen statt für die Katze: Eine witzige Katzentasse passt zum Wichteln im Büro oder als kleine Aufmerksamkeit für Katzenfans."
+      },
+      "faq": [
+        {
+          "frage": "Was schenkt man Katzenbesitzern, die schon alles haben?",
+          "antwort": "Schau auf Dinge, die Katzenhalter selten selbst kaufen: eine Kletterwand, eine Heizungsliege oder ein Fummelbrett. Auch eine Tasse mit Katzenmotiv ist eine schöne Idee, weil sie den Menschen meint und nicht nur das Tier."
+        },
+        {
+          "frage": "Welche Weihnachtsgeschenke für Katzenliebhaber gibt es unter 15 €?",
+          "antwort": "Unter 15 € passen ein Spielkissen mit Katzenminze, ein Kratzbrett aus Wellpappe, ein interaktives Katzenspielzeug oder eine Tasse mit Katzenmotiv. Das sind auch gute Wichtelgeschenke für Kollegen mit Katze."
+        },
+        {
+          "frage": "Kann man einer Katze Futter oder Leckerlis schenken?",
+          "antwort": "Besser nicht ohne Absprache. Viele Katzen fressen nur bestimmte Sorten oder bekommen spezielles Futter. Spielzeug, Liegeplätze und Zubehör sind die sicherere Wahl."
+        },
+        {
+          "frage": "Was ist ein gutes Geschenk für eine Wohnungskatze?",
+          "antwort": "Wohnungskatzen brauchen Beschäftigung und Klettermöglichkeiten. Ein Fummelbrett, ein Kratzbaum, eine Kletterwand oder eine Fensterliege mit Blick nach draußen bringen Abwechslung in ihren Alltag."
+        }
+      ]
+    },
+    "foto_id": 2566613
   }
 ];
