@@ -3623,5 +3623,72 @@ window.PRODUCTS = [
       "Klein und leicht zu verstauen",
       "Übungen mit eigenem Körpergewicht"
     ]
+  },
+  {
+    "title": "Gärkörbchen-Set für Brot",
+    "query": "Gärkörbchen Set rund Brot",
+    "emoji": "🥖",
+    "category": "kitchen",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "muttertag"
+    ],
+    "badge": "Für Hobbybäcker",
+    "highlights": [
+      "Gibt dem Teig beim Gehen Form",
+      "Mit Leineneinsatz",
+      "Für runde Brotlaibe"
+    ]
+  },
+  {
+    "title": "Mini-Stepper mit Expanderbändern",
+    "query": "Mini Stepper mit Bändern",
+    "emoji": "🦵",
+    "category": "sport",
+    "budget": "50to150",
+    "recipients": [
+      "household",
+      "parents",
+      "teenager"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Fürs Training zu Hause",
+    "highlights": [
+      "Passt unter Schreibtisch oder Sofa",
+      "Bänder für Arme und Schultern",
+      "Leise im Betrieb"
+    ]
+  },
+  {
+    "title": "Freilaufgehege für Kaninchen und Meerschweinchen",
+    "query": "Freilaufgehege Kaninchen Meerschweinchen",
+    "emoji": "🐇",
+    "category": "pets",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "kids",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "ostern"
+    ],
+    "badge": "Für Kleintiere",
+    "highlights": [
+      "Mehr Platz zum Laufen",
+      "Drinnen und draußen nutzbar",
+      "Einfach auf- und abbauen"
+    ]
   }
 ];

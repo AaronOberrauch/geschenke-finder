@@ -2109,5 +2109,110 @@ window.PINS = [
       "Sous-Vide-Garer",
       "Heißluftfritteuse"
     ]
+  },
+  {
+    "id": "2026-12-01-weihnachtsgeschenke-katzenliebhaber-unter-50",
+    "datum": "2026-12-01",
+    "titel": "Weihnachtsgeschenke für Katzenliebhaber unter 50 €: Kuschelplätze und Spielideen",
+    "beschreibung": "Du suchst ein Weihnachtsgeschenk für Katzenliebhaber, über das sich auch die Katze freut? Eine Heizungsliege, eine Katzenhöhle zum Kuscheln oder ein Fummelbrett sind schöne Geschenke für Katzenbesitzer. Alle Ideen für Katzenfans nach Budget findest du auf der Seite. #katzenliebe #geschenkefürkatzenbesitzer #weihnachtsgeschenke #werbung",
+    "emoji": "🐈",
+    "seite": "geschenke-fuer-katzenbesitzer",
+    "filter": {
+      "budget": "15to50"
+    },
+    "design": "d",
+    "foto": "katze weihnachtsbaum",
+    "produkte": [
+      "Heizungsliege für Katzen",
+      "Katzenhöhle zum Kuscheln",
+      "Fummelbrett für Katzen",
+      "Katzen-Trinkbrunnen",
+      "Katzen-Fensterliege",
+      "Erhöhter Katzennapf aus Keramik"
+    ],
+    "foto_id": 3822157
+  },
+  {
+    "id": "2026-12-01-weihnachtsgeschenke-kaffeeliebhaber-eltern",
+    "datum": "2026-12-01",
+    "titel": "Weihnachtsgeschenke für Kaffeeliebhaber: Ideen für Mama und Papa",
+    "beschreibung": "Deine Eltern starten nicht ohne Kaffee in den Tag? Ein Weihnachtsgeschenk für Kaffeeliebhaber wie eine Handkaffeemühle, eine French Press oder ein Milchaufschäumer macht den Morgen gemütlicher. Alle Geschenke für Kaffeeliebhaber findest du auf der Seite. #kaffeeliebe #geschenkefürkaffeeliebhaber #weihnachtsgeschenke #werbung",
+    "emoji": "☕",
+    "seite": "geschenke-fuer-kaffeeliebhaber",
+    "filter": {
+      "recipient": "parents"
+    },
+    "design": "d",
+    "foto": "kaffee tasse gemütlich",
+    "produkte": [
+      "Handkaffeemühle",
+      "French Press",
+      "Elektrischer Milchaufschäumer",
+      "Espressokocher für den Herd",
+      "Wasserkocher mit Temperaturwahl",
+      "Kaffeevollautomat"
+    ],
+    "foto_id": 1974841
+  },
+  {
+    "id": "2026-12-01-last-minute-weihnachtsgeschenke-fuer-den-freund",
+    "datum": "2026-12-01",
+    "titel": "Last-Minute-Weihnachtsgeschenke für den Freund bis 150 €: Ideen, wenn es schnell gehen muss",
+    "beschreibung": "Dir fehlt noch ein Weihnachtsgeschenk für den Freund oder für Papa? Eine beheizbare Weste, ein Kurzhantel-Set oder Noise-Cancelling-Kopfhörer sind Geschenke für Männer, die lange genutzt werden. Alle Last-Minute-Ideen nach Budget findest du auf der Seite. #weihnachtsgeschenke #geschenkefürmänner #lastminutegeschenke #werbung",
+    "emoji": "🎁",
+    "seite": "geschenke-fuer-maenner",
+    "filter": {
+      "budget": "50to150"
+    },
+    "design": "d",
+    "foto": "wohnzimmer weihnachten kamin",
+    "produkte": [
+      "Beheizbare Weste",
+      "Verstellbares Kurzhantel-Set",
+      "Noise-Cancelling-Kopfhörer",
+      "Massagepistole",
+      "Gusseisentopf mit Deckel",
+      "Bestückter Werkzeugkoffer"
+    ],
+    "foto_id": 558985
+  },
+  {
+    "id": "2026-12-01-weihnachtsgeschenke-home-workout-unter-50",
+    "datum": "2026-12-01",
+    "titel": "Weihnachtsgeschenke fürs Home Workout unter 50 €: Ideen für den Partner",
+    "beschreibung": "Dein Partner trainiert gern zu Hause? Ein Home-Workout-Geschenk wie eine Kettlebell, ein Balance Board oder ein Aerobic-Stepper passt gut unter den Weihnachtsbaum. Alle Fitness-Geschenke für zuhause unter 50 € findest du auf der Seite. #homeworkout #fitnessgeschenke #weihnachtsgeschenke #werbung",
+    "emoji": "🏋️",
+    "seite": "home-training-geschenke",
+    "filter": {
+      "budget": "15to50"
+    },
+    "design": "b",
+    "produkte": [
+      "Kettlebell",
+      "Balance Board aus Holz",
+      "Aerobic-Stepper höhenverstellbar",
+      "Yogamatte rutschfest",
+      "Klimmzugstange für den Türrahmen",
+      "Gewichtsmanschetten für Arme und Beine"
+    ]
+  },
+  {
+    "id": "2026-12-01-last-minute-weihnachtsgeschenke-oma-opa",
+    "datum": "2026-12-01",
+    "titel": "Last-Minute-Weihnachtsgeschenke für Oma und Opa: Tee, Teekanne und Rezeptbuch",
+    "beschreibung": "Du suchst noch schnell ein Weihnachtsgeschenk für Oma und Opa? Ein Tee-Geschenkset, eine Teekanne aus Glas mit Stövchen oder ein Rezeptbuch zum Selbstschreiben sind Geschenke für Großeltern, die von Herzen kommen. Alle Ideen für Eltern und Großeltern findest du auf der Seite. #weihnachtsgeschenke #geschenkefüroma #geschenkefüropa #werbung",
+    "emoji": "🫖",
+    "seite": "geschenke-fuer-eltern-und-grosseltern",
+    "filter": {
+      "category": "kitchen"
+    },
+    "design": "c",
+    "produkte": [
+      "Tee-Geschenkset",
+      "Teekanne aus Glas mit Stövchen",
+      "Rezeptbuch zum Selbstschreiben",
+      "Wasserkocher mit Temperaturwahl",
+      "Brotbackautomat"
+    ]
   }
 ];
