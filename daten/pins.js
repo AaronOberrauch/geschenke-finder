@@ -2214,5 +2214,112 @@ window.PINS = [
       "Wasserkocher mit Temperaturwahl",
       "Brotbackautomat"
     ]
+  },
+  {
+    "id": "2026-12-03-weihnachtsgeschenke-fuer-hobbybaecker-unter-50",
+    "datum": "2026-12-03",
+    "titel": "Weihnachtsgeschenke für Hobbybäcker unter 50 €: Ideen für die Weihnachtsbäckerei",
+    "beschreibung": "Du suchst Geschenke für Hobbybäcker, die in der Adventszeit am liebsten Plätzchen und Brot backen? Eine Gebäckpresse für Spritzgebäck, ein Gärkörbchen-Set für Brot oder ein Pizzastein sind schöne Weihnachtsgeschenke für die Küche. Alle Küchen-Ideen nach Budget findest du auf der Seite. #weihnachtsbäckerei #geschenkefürbäcker #weihnachtsgeschenke #werbung",
+    "emoji": "🍪",
+    "seite": "weihnachtsgeschenke",
+    "filter": {
+      "category": "kitchen",
+      "budget": "15to50"
+    },
+    "design": "d",
+    "foto": "plätzchen backen küche",
+    "produkte": [
+      "Gebäckpresse für Spritzgebäck",
+      "Gärkörbchen-Set für Brot",
+      "Pizzastein für den Backofen",
+      "Waffeleisen",
+      "Nudelmaschine",
+      "Rezeptbuch zum Selbstschreiben"
+    ],
+    "foto_id": 6881348
+  },
+  {
+    "id": "2026-12-03-last-minute-weihnachtsgeschenke-hundebesitzer-unter-15",
+    "datum": "2026-12-03",
+    "titel": "Last-Minute-Weihnachtsgeschenke für Hundebesitzer unter 15 €: Ideen für die Gassirunde",
+    "beschreibung": "Du suchst noch schnell ein Weihnachtsgeschenk für Hundebesitzer, das auch dem Hund Freude macht? Eine Hundeleine mit Reflektoren, ein LED-Leuchthalsband oder ein Leckerli-Beutel machen dunkle Winterspaziergänge schöner. Alle Geschenke für Tierfreunde unter 15 € findest du auf der Seite. #hundeliebe #geschenkefürhundebesitzer #weihnachtsgeschenke #werbung",
+    "emoji": "🐕",
+    "seite": "geschenke-fuer-tierfreunde",
+    "filter": {
+      "budget": "under15",
+      "recipient": "parents"
+    },
+    "design": "d",
+    "foto": "hund decke gemütlich",
+    "produkte": [
+      "Hundeleine mit Reflektoren",
+      "LED-Leuchthalsband für Hunde",
+      "Leckerli-Beutel für Spaziergänge",
+      "Hundehandtuch aus Mikrofaser",
+      "Schnüffelteppich für Hunde",
+      "Ballschleuder für Hunde"
+    ],
+    "foto_id": 4713013
+  },
+  {
+    "id": "2026-12-03-weihnachtsgeschenke-home-workout-eltern-bis-150",
+    "datum": "2026-12-03",
+    "titel": "Weihnachtsgeschenke fürs Home Workout bis 150 €: Ideen für Mama und Papa",
+    "beschreibung": "Du suchst Fitness Geschenke für zu Hause, mit denen Mama oder Papa im Wohnzimmer trainieren können? Ein Fitness-Trampolin, ein Mini-Stepper mit Expanderbändern oder ein verstellbares Kurzhantel-Set brauchen wenig Platz. Alle Home-Workout-Geschenke nach Budget findest du auf der Seite. #homeworkout #fitnessgeschenke #weihnachtsgeschenke #werbung",
+    "emoji": "🤸",
+    "seite": "home-training-geschenke",
+    "filter": {
+      "budget": "50to150",
+      "recipient": "parents"
+    },
+    "design": "d",
+    "foto": "sport dehnen frau",
+    "produkte": [
+      "Fitness-Trampolin für zu Hause",
+      "Mini-Stepper mit Expanderbändern",
+      "Verstellbares Kurzhantel-Set",
+      "Klappbare Hantelbank",
+      "Soft-Plyo-Box",
+      "Beheizbare Weste"
+    ],
+    "foto_id": 5520348
+  },
+  {
+    "id": "2026-12-03-last-minute-weihnachtsgeschenke-fuer-mama",
+    "datum": "2026-12-03",
+    "titel": "Last-Minute-Weihnachtsgeschenke für Mama: gemütliche Ideen für zu Hause",
+    "beschreibung": "Du suchst noch ein Weihnachtsgeschenk für Mama, wenn es schnell gehen muss? Eine Kuscheldecke mit Ärmeln, ein Duftkerzen-Set oder ein Fotoalbum zum Einkleben sind Geschenke für Frauen, die es gern gemütlich haben. Alle Ideen für Mama findest du auf der Seite. #weihnachtsgeschenke #geschenkfürmama #lastminutegeschenke #werbung",
+    "emoji": "🕯️",
+    "seite": "geschenke-fuer-frauen",
+    "filter": {
+      "recipient": "parents",
+      "category": "home"
+    },
+    "design": "c",
+    "produkte": [
+      "Kuscheldecke mit Ärmeln",
+      "Duftkerzen-Set",
+      "Fotoalbum zum Einkleben",
+      "Elektrische Heizdecke",
+      "Plüsch-Hausschuhe",
+      "Windlicht-Set aus Glas"
+    ]
+  },
+  {
+    "id": "2026-12-03-wichtelgeschenke-kolleginnen-wellness",
+    "datum": "2026-12-03",
+    "titel": "Wichtelgeschenke für Kolleginnen unter 15 €: Handcreme, Badebomben und Masken",
+    "beschreibung": "Du suchst ein Wichtelgeschenk für Kollegen oder eine kleine Aufmerksamkeit fürs Wichteln im Büro? Ein Handcreme-Set, Badebomben oder ein Gesichtsmasken-Set sind neutrale Wichtelgeschenke unter 15 €, die fast jeder gebrauchen kann. Alle Wichtel-Ideen findest du auf der Seite. #wichteln #wichtelgeschenke #wichtelnimbüro #werbung",
+    "emoji": "🧴",
+    "seite": "wichtelgeschenke-unter-15-euro",
+    "filter": {
+      "category": "beauty"
+    },
+    "design": "b",
+    "produkte": [
+      "Handcreme-Set",
+      "Badebomben-Set",
+      "Gesichtsmasken-Set"
+    ]
   }
 ];

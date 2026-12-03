@@ -3690,5 +3690,72 @@ window.PRODUCTS = [
       "Drinnen und draußen nutzbar",
       "Einfach auf- und abbauen"
     ]
+  },
+  {
+    "title": "Gebäckpresse für Spritzgebäck",
+    "query": "Gebäckpresse Spritzgebäck Edelstahl",
+    "emoji": "🍪",
+    "category": "kitchen",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "wichteln"
+    ],
+    "badge": "Für Hobbybäcker",
+    "highlights": [
+      "Mehrere Formscheiben für Plätzchen",
+      "Auch zum Verzieren nutzbar",
+      "Einfach zu zerlegen und zu reinigen"
+    ]
+  },
+  {
+    "title": "Hundeleine mit Reflektoren",
+    "query": "Hundeleine reflektierend",
+    "emoji": "🦮",
+    "category": "pets",
+    "budget": "under15",
+    "recipients": [
+      "household",
+      "parents",
+      "teenager"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "wichteln",
+      "nikolaus"
+    ],
+    "badge": "Für dunkle Gassirunden",
+    "highlights": [
+      "Reflektierende Nähte",
+      "Gepolsterte Handschlaufe",
+      "In verschiedenen Längen erhältlich"
+    ]
+  },
+  {
+    "title": "Fitness-Trampolin für zu Hause",
+    "query": "Fitness Trampolin klappbar Indoor",
+    "emoji": "🤸",
+    "category": "sport",
+    "budget": "50to150",
+    "recipients": [
+      "household",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Für Home-Workout",
+    "highlights": [
+      "Für Training im Wohnzimmer",
+      "Mit Haltegriff erhältlich",
+      "Platzsparend zu verstauen"
+    ]
   }
 ];
