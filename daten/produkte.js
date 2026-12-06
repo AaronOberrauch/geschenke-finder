@@ -3757,5 +3757,71 @@ window.PRODUCTS = [
       "Mit Haltegriff erhältlich",
       "Platzsparend zu verstauen"
     ]
+  },
+  {
+    "title": "Küchenmaschine mit Knethaken",
+    "query": "Küchenmaschine Knethaken Rührschüssel",
+    "emoji": "🥣",
+    "category": "kitchen",
+    "budget": "50to150",
+    "recipients": [
+      "household",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "muttertag"
+    ],
+    "badge": "Für Hobbybäcker",
+    "highlights": [
+      "Knetet, rührt und schlägt",
+      "Große Rührschüssel",
+      "Mit mehreren Aufsätzen"
+    ]
+  },
+  {
+    "title": "Fellpflegehandschuh für Katzen",
+    "query": "Fellpflegehandschuh Katze",
+    "emoji": "🧤",
+    "category": "pets",
+    "budget": "under15",
+    "recipients": [
+      "household",
+      "kids"
+    ],
+    "occasions": [
+      "weihnachten",
+      "wichteln",
+      "geburtstag"
+    ],
+    "badge": "Für Katzenfans",
+    "highlights": [
+      "Bürsten wie beim Streicheln",
+      "Sammelt lose Haare",
+      "Passt an jede Hand"
+    ]
+  },
+  {
+    "title": "Bodenschutzmatte für Fitnessgeräte",
+    "query": "Bodenschutzmatte Fitnessgeräte",
+    "emoji": "🏋️",
+    "category": "sport",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "parents",
+      "teenager"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Fürs Home-Gym",
+    "highlights": [
+      "Schützt den Boden",
+      "Dämpft Geräusche",
+      "Rutschfeste Unterlage"
+    ]
   }
 ];

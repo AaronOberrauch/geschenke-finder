@@ -1120,5 +1120,75 @@ window.PAGES = [
       ]
     },
     "foto_id": 2566613
+  },
+  {
+    "slug": "geschenke-fuer-hobbybaecker",
+    "titel": "Geschenke für Hobbybäcker: Ideen für alle, die gerne backen",
+    "kurztitel": "Für Hobbybäcker",
+    "emoji": "🥖",
+    "anlass": "geburtstag",
+    "monate": [],
+    "beschreibung": "Geschenke für Hobbybäcker: Küchenmaschine, Gärkörbchen, Pizzastein, Gebäckpresse und Backmatten – Ideen für Brot, Plätzchen und Kuchen.",
+    "intro": "Für alle, bei denen am Wochenende der Ofen läuft und die Küche nach frischem Brot oder Plätzchen duftet. Hier findest du Ideen für Backfans – vom kleinen Helfer bis zur Küchenmaschine.",
+    "filter": {},
+    "foto": "brot backen küche",
+    "produkte": [
+      "Küchenmaschine mit Knethaken",
+      "Brotbackautomat",
+      "Gärkörbchen-Set für Brot",
+      "Gebäckpresse für Spritzgebäck",
+      "Silikon-Backmatten-Set",
+      "Plätzchen-Ausstecher-Set",
+      "Pizzastein für den Backofen",
+      "Gusseisentopf mit Deckel",
+      "Waffeleisen",
+      "Rezeptbuch zum Selbstschreiben"
+    ],
+    "ratgeber": {
+      "titel": "Ratgeber: Geschenke für Hobbybäcker",
+      "abschnitte": [
+        {
+          "ueberschrift": "Welcher Backtyp ist es?",
+          "text": "Hobbybäcker ist nicht gleich Hobbybäcker. Manche backen vor allem Plätzchen und Kuchen, andere haben ihren eigenen Sauerteig im Kühlschrank und backen jede Woche Brot, wieder andere lieben Pizza aus dem eigenen Ofen. Bevor du ein Geschenk aussuchst, lohnt sich ein kurzer Blick darauf, was die Person am liebsten backt.\n\nFür Brotbäcker passen ein Gärkörbchen-Set, ein Gusseisentopf, in dem Brot schön aufgeht und eine knusprige Kruste bekommt, oder ein Brotbackautomat für alle, die es bequem mögen. Wer gerne Plätzchen und Kuchen backt, freut sich eher über eine Gebäckpresse, Ausstecher oder Backmatten. Und für Pizza-Fans ist ein Pizzastein eine Idee, die den heimischen Backofen deutlich vielseitiger macht."
+        },
+        {
+          "ueberschrift": "Kleine Helfer oder großes Geschenk?",
+          "text": "Kleine Geschenke für Backfans unter 15 € sind zum Beispiel Silikon-Backmatten oder ein Plätzchen-Ausstecher-Set. Sie werden in der Weihnachtsbäckerei oft gebraucht, gehen aber gern mal verloren oder verschleißen. Darum sind sie auch als Wichtelgeschenk für Kollegen, die gerne backen, eine gute Wahl.\n\nWenn du mehr ausgeben möchtest, ist eine Küchenmaschine mit Knethaken das Geschenk, über das sich viele Hobbybäcker am meisten freuen: Sie knetet schwere Brotteige, die von Hand viel Kraft kosten, und schlägt Sahne oder Eischnee. Frag vorher vorsichtig nach, ob schon ein Gerät in der Küche steht, und denk an den Platz auf der Arbeitsfläche. Auch ein Gemeinschaftsgeschenk mit Geschwistern oder Freunden ist dafür eine schöne Möglichkeit."
+        },
+        {
+          "ueberschrift": "Typische Fehler beim Schenken",
+          "text": "Der häufigste Fehler ist ein Gerät, das es schon gibt – gerade Waffeleisen, Brotbackautomaten und Küchenmaschinen stehen in vielen Haushalten bereits. Ein zweiter Fehler sind Spezialwerkzeuge für eine Backart, die die Person gar nicht mag. Wer nie Brot backt, braucht auch kein Gärkörbchen.\n\nPersönlicher wird es, wenn du etwas dazulegst: ein Lieblingsrezept von dir, eine kleine Karte oder ein Rezeptbuch zum Selbstschreiben, in das die eigenen Familienrezepte wandern. So wird aus einem praktischen Küchenhelfer ein Geschenk mit Erinnerungswert. Und noch ein Tipp: Lebensmittel wie Mehl oder Backmischungen nur verschenken, wenn du weißt, was die Person gerne mag und verträgt."
+        }
+      ],
+      "produkttexte": {
+        "Küchenmaschine mit Knethaken": "Für Hobbybäcker, die viel Brot, Hefezopf oder Pizzateig machen. Die Maschine übernimmt das lange Kneten und schlägt auch Sahne oder Eischnee – ein großes Geschenk, gut auch als Gemeinschaftsgeschenk.",
+        "Brotbackautomat": "Für alle, die frisches Brot lieben, aber wenig Zeit haben. Zutaten hinein, Programm wählen, und der Automat knetet, lässt gehen und backt.",
+        "Gärkörbchen-Set für Brot": "Für Brotbäcker, die ihrem Laib eine schöne Form und das typische Rillenmuster geben möchten. Passt gut zu allen, die mit Sauerteig oder Hefe experimentieren.",
+        "Gebäckpresse für Spritzgebäck": "Für die Weihnachtsbäckerei: Mit der Presse entstehen viele gleichmäßige Plätzchen in verschiedenen Formen. Schön für Familien, die gemeinsam backen.",
+        "Silikon-Backmatten-Set": "Ein kleines, praktisches Geschenk unter 15 €: Die Matten ersetzen Backpapier und lassen sich immer wieder verwenden. Gut zum Wichteln für Backfans.",
+        "Pizzastein für den Backofen": "Für Pizza-Fans, die ihren Teig selbst machen. Der Stein speichert Hitze und hilft, dass der Boden knusprig wird – auch Fladenbrot gelingt darauf gut.",
+        "Gusseisentopf mit Deckel": "Ein Topf für viele Jahre: Brotbäcker backen darin Brot mit kräftiger Kruste, und für Schmorgerichte ist er ebenfalls ideal. Passt zu allen, die gern backen und kochen.",
+        "Rezeptbuch zum Selbstschreiben": "Für die gesammelten Lieblingsrezepte der Familie. Ein persönliches Geschenk, das sich gut mit einem kleinen Backhelfer kombinieren lässt."
+      },
+      "faq": [
+        {
+          "frage": "Was schenkt man einem Hobbybäcker, der schon alles hat?",
+          "antwort": "Schau auf Spezialzubehör für die Lieblings-Backart: ein Gärkörbchen-Set für Brotbäcker, einen Pizzastein für Pizza-Fans oder eine Gebäckpresse für die Weihnachtsbäckerei. Auch ein Rezeptbuch zum Selbstschreiben passt fast immer."
+        },
+        {
+          "frage": "Welche Geschenke für Backfans gibt es unter 15 €?",
+          "antwort": "Unter 15 € passen Silikon-Backmatten oder ein Plätzchen-Ausstecher-Set. Beides wird beim Backen oft gebraucht und eignet sich auch gut als Wichtelgeschenk für Kollegen, die gerne backen."
+        },
+        {
+          "frage": "Was ist ein gutes Weihnachtsgeschenk für Hobbybäcker?",
+          "antwort": "Zu Weihnachten passen Dinge für die Weihnachtsbäckerei wie eine Gebäckpresse oder Ausstecher. Wer mehr ausgeben möchte, schenkt eine Küchenmaschine mit Knethaken oder einen Brotbackautomaten – vorher aber klären, ob schon ein Gerät vorhanden ist."
+        },
+        {
+          "frage": "Was schenkt man jemandem, der gerne Brot backt?",
+          "antwort": "Für Brotbäcker eignen sich ein Gärkörbchen-Set, ein Gusseisentopf für eine knusprige Kruste oder eine Küchenmaschine, die schwere Teige knetet. Wer es bequem mag, freut sich über einen Brotbackautomaten."
+        }
+      ]
+    },
+    "foto_id": 943245
   }
 ];

@@ -2321,5 +2321,106 @@ window.PINS = [
       "Badebomben-Set",
       "Gesichtsmasken-Set"
     ]
+  },
+  {
+    "id": "2026-12-06-weihnachtsgeschenke-hobbybaecker-bis-150",
+    "datum": "2026-12-06",
+    "titel": "Geschenke für Hobbybäcker bis 150 €: Küchenmaschine, Brotbackautomat, Gusseisentopf zu Weihnachten",
+    "beschreibung": "Du suchst ein Weihnachtsgeschenk für Hobbybäcker oder ein Geschenk für jemanden, der gerne Brot backt? Eine Küchenmaschine mit Knethaken, ein Brotbackautomat oder ein Gusseisentopf für knuspriges Brot sind größere Geschenke für Backfans. Alle Ideen für Hobbybäcker findest du auf der Seite. #geschenkefürhobbybäcker #brotbacken #weihnachtsgeschenke #werbung",
+    "emoji": "🥖",
+    "seite": "geschenke-fuer-hobbybaecker",
+    "filter": {
+      "budget": "50to150"
+    },
+    "design": "d",
+    "foto": "brot backen küche",
+    "produkte": [
+      "Küchenmaschine mit Knethaken",
+      "Brotbackautomat",
+      "Gusseisentopf mit Deckel"
+    ],
+    "foto_id": 943245
+  },
+  {
+    "id": "2026-12-06-last-minute-weihnachtsgeschenke-katzenliebhaber-unter-15",
+    "datum": "2026-12-06",
+    "titel": "Last-Minute-Geschenke für Katzenliebhaber unter 15 €: kleine Ideen zu Weihnachten",
+    "beschreibung": "Du brauchst noch schnell ein Weihnachtsgeschenk für Katzenliebhaber oder ein kleines Geschenk für Katzenbesitzer unter 15 €? Ein Spielkissen mit Katzenminze, ein Kratzbrett aus Wellpappe oder eine Tasse mit Katzenmotiv machen Katzenfans und ihren Stubentigern Freude. Alle Ideen findest du auf der Seite. #geschenkefürkatzenbesitzer #katzenliebe #weihnachtsgeschenke #werbung",
+    "emoji": "🐱",
+    "seite": "geschenke-fuer-katzenbesitzer",
+    "filter": {
+      "budget": "under15"
+    },
+    "design": "d",
+    "foto": "katze kuscheln winter",
+    "produkte": [
+      "Interaktives Katzenspielzeug",
+      "Spielkissen mit Katzenminze",
+      "Kratzbrett aus Wellpappe",
+      "Tasse mit Katzenmotiv"
+    ],
+    "foto_id": 2706241
+  },
+  {
+    "id": "2026-12-06-weihnachtsgeschenke-home-workout-sportfans",
+    "datum": "2026-12-06",
+    "titel": "Weihnachtsgeschenke fürs Home Workout: Ideen für Sportfans, die zu Hause trainieren",
+    "beschreibung": "Du suchst Fitness Geschenke zu Weihnachten für jemanden, der lieber zu Hause trainiert? Eine Kettlebell, eine Klimmzugstange für den Türrahmen oder eine Bodenschutzmatte fürs Home-Gym passen gut zu Home Workout Fans – und zu guten Vorsätzen fürs neue Jahr. Alle Ideen findest du auf der Seite. #homeworkout #fitnessgeschenke #weihnachtsgeschenke #werbung",
+    "emoji": "🏋️",
+    "seite": "weihnachtsgeschenke",
+    "filter": {
+      "category": "sport"
+    },
+    "design": "b",
+    "produkte": [
+      "Kettlebell",
+      "Klimmzugstange für den Türrahmen",
+      "Bodenschutzmatte für Fitnessgeräte",
+      "Verstellbares Kurzhantel-Set",
+      "Liegestützgriffe",
+      "Fitnessbänder-Set"
+    ]
+  },
+  {
+    "id": "2026-12-06-weihnachtsgeschenke-oma-opa-gemuetlich",
+    "datum": "2026-12-06",
+    "titel": "Weihnachtsgeschenke für Oma und Opa: gemütliche Ideen für zu Hause",
+    "beschreibung": "Du suchst noch Weihnachtsgeschenke für Oma und Opa oder ein Geschenk für die Großeltern, das wirklich benutzt wird? Gemütliche Ideen für zu Hause wie eine Kuscheldecke, ein Fotoalbum zum Einkleben oder ein digitaler Bilderrahmen bringen Wärme ins Wohnzimmer. Alle Ideen für Eltern und Großeltern findest du auf der Seite. #geschenkefüroma #geschenkefüropa #weihnachtsgeschenke #werbung",
+    "emoji": "🛋️",
+    "seite": "geschenke-fuer-eltern-und-grosseltern",
+    "filter": {
+      "category": "home"
+    },
+    "design": "d",
+    "foto": "großeltern weihnachten wohnzimmer",
+    "produkte": [
+      "Kuscheldecke mit Ärmeln",
+      "Fotoalbum zum Einkleben",
+      "Digitaler Bilderrahmen mit WLAN",
+      "Elektrische Heizdecke",
+      "Wärmflasche mit Strickbezug",
+      "Plüsch-Hausschuhe"
+    ],
+    "foto_id": 932346
+  },
+  {
+    "id": "2026-12-06-wichtelgeschenke-sportliche-kollegen-unter-15",
+    "datum": "2026-12-06",
+    "titel": "Wichtelgeschenke für sportliche Kollegen unter 15 €: kleine Ideen fürs Training",
+    "beschreibung": "Du suchst ein Wichtelgeschenk für Kollegen, die gern Sport machen? Ein Springseil mit Zähler, eine Faszienrolle oder Liegestützgriffe sind Wichtelgeschenke unter 15 €, die beim Training zu Hause wirklich zum Einsatz kommen. Alle Wichtel-Ideen findest du auf der Seite. #wichteln #wichtelgeschenke #wichtelnimbüro #werbung",
+    "emoji": "🎽",
+    "seite": "wichtelgeschenke-unter-15-euro",
+    "filter": {
+      "category": "sport"
+    },
+    "design": "c",
+    "produkte": [
+      "Fitnessbänder-Set",
+      "Springseil mit Zähler",
+      "Faszienrolle",
+      "Pilates-Ring",
+      "Liegestützgriffe",
+      "Gleitscheiben für Home-Workout"
+    ]
   }
 ];
