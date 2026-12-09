@@ -2422,5 +2422,74 @@ window.PINS = [
       "Liegestützgriffe",
       "Gleitscheiben für Home-Workout"
     ]
+  },
+  {
+    "id": "2026-12-09-weihnachtsgeschenke-hobbykoeche-eltern",
+    "datum": "2026-12-09",
+    "titel": "Weihnachtsgeschenke für Hobbyköche bis 150 €: Ideen für Mama und Papa, die gern kochen",
+    "beschreibung": "Du suchst ein Weihnachtsgeschenk für Mama oder Papa, die gern kochen? Ein Gusseisentopf, ein gutes Messer oder eine Küchenmaschine sind Geschenke für Hobbyköche, die in der Küche oft zum Einsatz kommen. Alle Ideen nach Budget sortiert findest du auf der Seite. #weihnachtsgeschenke #hobbykoch #geschenkefüreltern #werbung",
+    "emoji": "🍲",
+    "seite": "geschenke-fuer-hobbykoeche",
+    "filter": {
+      "recipient": "parents",
+      "budget": "50to150"
+    },
+    "design": "d",
+    "foto": "kochen küche familie",
+    "foto_id": 1951256
+  },
+  {
+    "id": "2026-12-09-weihnachtsgeschenke-hundebesitzer-zuhause",
+    "datum": "2026-12-09",
+    "titel": "Weihnachtsgeschenke für Hundebesitzer: gemütliche Ideen für Hund und Halter",
+    "beschreibung": "Du suchst noch Weihnachtsgeschenke für Hundebesitzer oder ein kleines Geschenk für Katzenliebhaber? Ein Hundebett mit erhöhtem Rand, ein Hundepullover für den Winter oder ein Intelligenzspielzeug machen Tier und Halter an Weihnachten Freude. Alle Ideen für Tierfreunde findest du auf der Seite. #weihnachtsgeschenke #hundebesitzer #geschenkideen #werbung",
+    "emoji": "🐶",
+    "seite": "weihnachtsgeschenke",
+    "filter": {
+      "category": "pets",
+      "recipient": "household"
+    },
+    "design": "d",
+    "foto": "hund weihnachten kamin",
+    "foto_id": 2037892
+  },
+  {
+    "id": "2026-12-09-last-minute-home-workout-unter-15",
+    "datum": "2026-12-09",
+    "titel": "Last-Minute-Weihnachtsgeschenke fürs Home Workout unter 15 €: kleine Ideen für Sportfans",
+    "beschreibung": "Du brauchst noch schnell ein kleines Weihnachtsgeschenk für jemanden, der zu Hause trainiert? Fitnessbänder, ein Springseil mit Zähler oder eine Faszienrolle sind Home-Workout-Geschenke unter 15 €, die auch gut zu guten Vorsätzen passen. Alle Ideen nach Budget findest du auf der Seite. #homeworkout #weihnachtsgeschenke #lastminutegeschenke #werbung",
+    "emoji": "🏋️",
+    "seite": "home-training-geschenke",
+    "filter": {
+      "budget": "under15",
+      "recipient": "household"
+    },
+    "design": "d",
+    "foto": "sport wohnzimmer matte",
+    "foto_id": 3053489
+  },
+  {
+    "id": "2026-12-09-weihnachtsgeschenke-gamer-bis-150",
+    "datum": "2026-12-09",
+    "titel": "Weihnachtsgeschenke für Gamer: Headset, Tastatur und Retro-Konsole fürs Gaming-Zimmer",
+    "beschreibung": "Du suchst ein Weihnachtsgeschenk für Gamer, egal ob Konsole oder PC? Ein Gaming-Headset, eine mechanische Gaming-Tastatur oder eine Retro-Spielkonsole mit Klassikern bringen Abwechslung ins Gaming-Zimmer. Alle Geschenke für Gamer findest du auf der Seite. #gamer #weihnachtsgeschenke #gaming #werbung",
+    "emoji": "🎮",
+    "seite": "geschenke-fuer-gamer",
+    "filter": {
+      "category": "tech"
+    },
+    "design": "b"
+  },
+  {
+    "id": "2026-12-09-last-minute-weihnachtsgeschenke-teenager-zimmer",
+    "datum": "2026-12-09",
+    "titel": "Last-Minute-Weihnachtsgeschenke für Teenager: Ideen fürs eigene Zimmer",
+    "beschreibung": "Dir fehlt noch ein Weihnachtsgeschenk für Teenager? Ein LED-Neonschild, ein Hängesessel oder eine Kuscheldecke mit Ärmeln machen das eigene Zimmer gemütlicher und kommen bei Jugendlichen gut an. Alle Geschenke für Teenager nach Budget findest du auf der Seite. #geschenkefürteenager #weihnachtsgeschenke #lastminutegeschenke #werbung",
+    "emoji": "🛋️",
+    "seite": "geschenke-fuer-teenager",
+    "filter": {
+      "category": "home"
+    },
+    "design": "c"
   }
 ];

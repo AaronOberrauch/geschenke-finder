@@ -3823,5 +3823,72 @@ window.PRODUCTS = [
       "Dämpft Geräusche",
       "Rutschfeste Unterlage"
     ]
+  },
+  {
+    "title": "Aquarium-Deko-Set",
+    "query": "Aquarium Deko Set Steine Pflanzen",
+    "emoji": "🐠",
+    "category": "pets",
+    "budget": "under15",
+    "recipients": [
+      "household",
+      "kids",
+      "teenager"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "wichteln"
+    ],
+    "badge": "Für Aquarienfans",
+    "highlights": [
+      "Steine, Pflanzen und Verstecke",
+      "Bietet Fischen Rückzugsorte",
+      "Lässt sich immer neu anordnen"
+    ]
+  },
+  {
+    "title": "Standboxsack für zu Hause",
+    "query": "Standboxsack Erwachsene",
+    "emoji": "🥊",
+    "category": "sport",
+    "budget": "50to150",
+    "recipients": [
+      "household",
+      "teenager"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Fürs Home-Gym",
+    "highlights": [
+      "Steht frei, ohne Deckenhaken",
+      "Standfuß mit Wasser oder Sand befüllbar",
+      "Höhe meist verstellbar"
+    ]
+  },
+  {
+    "title": "Kulturbeutel zum Aufhängen",
+    "query": "Kulturbeutel zum Aufhängen groß",
+    "emoji": "👝",
+    "category": "beauty",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "teenager",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "valentinstag"
+    ],
+    "badge": "Für unterwegs",
+    "highlights": [
+      "Mit Haken zum Aufhängen",
+      "Mehrere Fächer für Ordnung",
+      "Praktisch auf Reisen"
+    ]
   }
 ];
