@@ -2491,5 +2491,109 @@ window.PINS = [
       "category": "home"
     },
     "design": "c"
+  },
+  {
+    "id": "2026-12-11-weihnachtsgeschenke-mama-backt",
+    "datum": "2026-12-11",
+    "titel": "Weihnachtsgeschenke für Mama, die gern backt: Ideen für die Weihnachtsbäckerei",
+    "beschreibung": "Du suchst ein Weihnachtsgeschenk für Mama, die gerne backt, oder ein Geschenk für Hobbybäcker in der Familie? Eine Gebäckpresse für Spritzgebäck, ein Gärkörbchen-Set für Brot oder ein Rezeptbuch zum Selbstschreiben passen perfekt in die Weihnachtsbäckerei. Alle Geschenke für Hobbybäcker findest du auf der Seite. #hobbybäcker #weihnachtsgeschenke #backen #werbung",
+    "emoji": "🍪",
+    "seite": "geschenke-fuer-hobbybaecker",
+    "filter": {
+      "recipient": "parents"
+    },
+    "design": "d",
+    "foto": "plätzchen backen küche",
+    "produkte": [
+      "Küchenmaschine mit Knethaken",
+      "Gebäckpresse für Spritzgebäck",
+      "Gärkörbchen-Set für Brot",
+      "Rezeptbuch zum Selbstschreiben",
+      "Gusseisentopf mit Deckel",
+      "Plätzchen-Ausstecher-Set"
+    ],
+    "foto_id": 6881348
+  },
+  {
+    "id": "2026-12-11-weihnachtsgeschenke-kinder-bis-150",
+    "datum": "2026-12-11",
+    "titel": "Weihnachtsgeschenke für Kinder bis 150 €: Laufrad, Lernroboter und Magnetbausteine",
+    "beschreibung": "Du suchst Weihnachtsgeschenke für Kinder, die lange Freude machen? Magnetbausteine für Kinder, ein Kinder-Laufrad oder ein programmierbarer Lernroboter sind größere Geschenke, gern auch gemeinsam von Eltern und Großeltern – vieles davon ist Spielzeug ohne Bildschirm. Alle Ideen nach Budget sortiert findest du auf der Seite. #weihnachtsgeschenke #geschenkefürkinder #spielzeug #werbung",
+    "emoji": "🧸",
+    "seite": "weihnachtsgeschenke",
+    "filter": {
+      "recipient": "kids",
+      "budget": "50to150"
+    },
+    "design": "d",
+    "foto": "kinder weihnachtsbaum spielen",
+    "produkte": [
+      "Magnetbausteine für Kinder",
+      "Kinder-Laufrad",
+      "Programmierbarer Lernroboter",
+      "Kinder-Tablet mit Schutzhülle"
+    ],
+    "foto_id": 7626238
+  },
+  {
+    "id": "2026-12-11-last-minute-hundebesitzer-unter-50",
+    "datum": "2026-12-11",
+    "titel": "Last-Minute-Geschenke für Hundebesitzer unter 50 €: Ideen für Mama und Papa mit Hund",
+    "beschreibung": "Dir fehlt noch ein Weihnachtsgeschenk für Hundebesitzer in der Familie? Ein Hundebademantel für nasse Gassirunden, ein Hundepullover für den Winter oder ein Intelligenzspielzeug für Hunde freuen Hund und Halter gleichermaßen. Alle Geschenke für Tierfreunde nach Budget findest du auf der Seite. #hundebesitzer #weihnachtsgeschenke #hundeliebe #werbung",
+    "emoji": "🐶",
+    "seite": "geschenke-fuer-tierfreunde",
+    "filter": {
+      "budget": "15to50",
+      "recipient": "parents"
+    },
+    "design": "d",
+    "foto": "hund decke weihnachten",
+    "produkte": [
+      "Hundebademantel",
+      "Hundepullover für den Winter",
+      "Intelligenzspielzeug für Hunde",
+      "Hundedecke fürs Auto",
+      "Gepolstertes Hundegeschirr",
+      "Hunde-Regenmantel"
+    ],
+    "foto_id": 10024592
+  },
+  {
+    "id": "2026-12-11-home-workout-teenager-unter-50",
+    "datum": "2026-12-11",
+    "titel": "Last-Minute-Weihnachtsgeschenke fürs Home Workout: Ideen für sportliche Teenager unter 50 €",
+    "beschreibung": "Du suchst ein Home Workout Geschenk für Teenager, die gern zu Hause trainieren? Eine Gewichtsweste, eine Klimmzugstange für den Türrahmen oder eine rutschfeste Yogamatte passen auch ins eigene Zimmer – und zu guten Vorsätzen fürs neue Jahr. Alle Fitness-Geschenke nach Budget findest du auf der Seite. #homeworkout #weihnachtsgeschenke #fitness #werbung",
+    "emoji": "🏋️",
+    "seite": "home-training-geschenke",
+    "filter": {
+      "recipient": "teenager",
+      "budget": "15to50"
+    },
+    "design": "c",
+    "produkte": [
+      "Gewichtsweste",
+      "Klimmzugstange für den Türrahmen",
+      "Yogamatte rutschfest",
+      "Kettlebell",
+      "Balance Board aus Holz"
+    ]
+  },
+  {
+    "id": "2026-12-11-wichtelgeschenke-technik-unter-15",
+    "datum": "2026-12-11",
+    "titel": "Wichtelgeschenke für Technikfans unter 15 €: kleine Ideen für Schreibtisch und Zimmer",
+    "beschreibung": "Du suchst noch ein Wichtelgeschenk für Kollegen oder Freunde, die Technik mögen? Ein LED-Strip mit App-Steuerung, eine Sunset-Lampe oder ein Headset-Ständer für den Schreibtisch sind kleine Wichtelgeschenke unter 15 €, die gern benutzt werden. Alle Ideen findest du auf der Seite. #wichtelgeschenke #wichteln #technik #werbung",
+    "emoji": "💡",
+    "seite": "wichtelgeschenke-unter-15-euro",
+    "filter": {
+      "category": "tech"
+    },
+    "design": "b",
+    "produkte": [
+      "LED-Strip mit App-Steuerung",
+      "Sunset-Lampe",
+      "Headset-Ständer für den Schreibtisch",
+      "Gaming-Mauspad XXL"
+    ]
   }
 ];

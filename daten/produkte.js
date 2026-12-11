@@ -3890,5 +3890,67 @@ window.PRODUCTS = [
       "Mehrere Fächer für Ordnung",
       "Praktisch auf Reisen"
     ]
+  },
+  {
+    "title": "Hundebademantel",
+    "query": "Hundebademantel Frottee",
+    "emoji": "🐕",
+    "category": "pets",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Nach dem Gassigehen",
+    "highlights": [
+      "Saugfähiger Frottee- oder Mikrofaser",
+      "Einfach anzuziehen",
+      "In mehreren Größen erhältlich"
+    ]
+  },
+  {
+    "title": "Gewichtsweste",
+    "query": "Gewichtsweste Training verstellbar",
+    "emoji": "🦺",
+    "category": "sport",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "teenager"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Fürs Training zu Hause",
+    "highlights": [
+      "Verstellbare Gurte",
+      "Gewicht auf Brust und Rücken verteilt",
+      "Für Workouts und Spaziergänge"
+    ]
+  },
+  {
+    "title": "Magnetbausteine für Kinder",
+    "query": "Magnetbausteine Kinder großes Set",
+    "emoji": "🧲",
+    "category": "fun",
+    "budget": "50to150",
+    "recipients": [
+      "kids"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Spielen ohne Bildschirm",
+    "highlights": [
+      "Teile halten mit Magneten zusammen",
+      "Für flache Muster und 3D-Bauten",
+      "Viele Teile zum freien Bauen"
+    ]
   }
 ];
