@@ -1190,5 +1190,71 @@ window.PAGES = [
       ]
     },
     "foto_id": 943245
+  },
+  {
+    "slug": "geschenke-fuer-gartenfreunde",
+    "titel": "Geschenke für Gartenfreunde: Ideen für Garten, Balkon und Terrasse",
+    "kurztitel": "Für Gartenfreunde",
+    "emoji": "🌻",
+    "anlass": "geburtstag",
+    "monate": [],
+    "beschreibung": "Geschenke für Gartenfreunde: Gartenwerkzeug, Futterhaus für Wildvögel, Kräutergarten und Hängematte – Ideen für Garten, Balkon und Terrasse.",
+    "intro": "Für alle, die im Winter schon die Beete fürs Frühjahr planen und im Sommer am liebsten draußen sind. Hier findest du Ideen für Hobbygärtner – zum Arbeiten, Beobachten und Ausruhen im Grünen.",
+    "filter": {},
+    "foto": "garten blumen gießkanne",
+    "produkte": [
+      "Gartenwerkzeug-Set",
+      "Futterhaus für Wildvögel",
+      "Kräutergarten-Anzuchtset",
+      "Hängematte mit Gestell",
+      "Hängesessel",
+      "Windlicht-Set aus Glas",
+      "Multitool",
+      "Grillbesteck-Set im Koffer"
+    ],
+    "ratgeber": {
+      "titel": "Ratgeber: Geschenke für Gartenfreunde",
+      "abschnitte": [
+        {
+          "ueberschrift": "Großer Garten, Balkon oder Fensterbank?",
+          "text": "Bevor du ein Geschenk für Hobbygärtner aussuchst, überleg kurz, wie viel Platz die Person hat. Wer einen eigenen Garten pflegt, kann mit einem Futterhaus für Wildvögel oder einer Hängematte mit Gestell viel anfangen. Auf einem kleinen Balkon steht beides schnell im Weg – dort passen ein Windlicht-Set oder ein handliches Gartenwerkzeug-Set für Töpfe und Kästen besser.\n\nAuch ganz ohne Außenfläche lässt sich gärtnern: Ein Kräutergarten-Anzuchtset braucht nur eine helle Fensterbank. Das ist eine schöne Idee für Menschen in der Stadt, die gern frische Kräuter in der Küche hätten, und für alle, die das Gärtnern erst einmal ausprobieren möchten."
+        },
+        {
+          "ueberschrift": "Zum Arbeiten, Beobachten oder Ausruhen",
+          "text": "Gartenfreunde mögen ihren Garten aus ganz verschiedenen Gründen. Die einen wollen pflanzen, jäten und ernten. Für sie ist Werkzeug ein Geschenk, das wirklich benutzt wird: Handschaufel und kleine Harke sind ständig im Einsatz, und ein Multitool in der Hosentasche hilft bei Schnur, Draht und lockeren Schrauben.\n\nAndere schauen am liebsten zu, was im Garten passiert. Ein Futterhaus bringt gerade im Winter Leben vor das Fenster, und Kinder lernen nebenbei die ersten Vogelarten kennen. Und wer den Garten vor allem als Ort zum Abschalten sieht, freut sich über einen Hängesessel, eine Hängematte oder ein Grillbesteck-Set für lange Sommerabende mit Freunden."
+        },
+        {
+          "ueberschrift": "Typische Fehler beim Schenken",
+          "text": "Pflanzen wirken wie das naheliegende Geschenk, sind aber heikel: Standort, Boden und Geschmack müssen passen, und im Winter lässt sich vieles gar nicht einpflanzen. Wenn du unsicher bist, ist Zubehör die entspanntere Wahl, weil es nicht sofort versorgt werden muss.\n\nBei größeren Dingen wie einer Hängematte mit Gestell oder einem Hängesessel solltest du vorher klären, ob genug Platz da ist und wo das Geschenk im Winter steht. Beim Hängesessel kommt es außerdem auf die Befestigung an: Manche Modelle haben ein eigenes Gestell, andere brauchen eine tragfähige Decke. Persönlicher wird ein Gartengeschenk mit einer Kleinigkeit dazu, etwa selbst gesammelten Samen aus deinem eigenen Garten oder einem Gutschein für einen gemeinsamen Nachmittag im Beet."
+        }
+      ],
+      "produkttexte": {
+        "Gartenwerkzeug-Set": "Für Hobbygärtner, die viel in Beeten, Kübeln und Balkonkästen arbeiten. Auch gut für Einsteiger, die gerade ihren ersten Garten oder Balkon bepflanzen und noch kein eigenes Werkzeug haben.",
+        "Futterhaus für Wildvögel": "Für Naturfreunde, die gern am Fenster sitzen und Vögel beobachten. Ein schönes Geschenk für Großeltern und Enkel, die gemeinsam herausfinden wollen, wer zu Besuch kommt.",
+        "Kräutergarten-Anzuchtset": "Eine kleine Idee unter 15 € für alle, die gern mit frischen Kräutern kochen. Das Set passt auf die Fensterbank und eignet sich auch für Menschen ohne Garten.",
+        "Hängematte mit Gestell": "Für Gartenbesitzer, die nach der Arbeit im Beet auch mal die Füße hochlegen sollen. Durch das Gestell braucht es keine Bäume – nur genug Platz auf Rasen oder Terrasse.",
+        "Windlicht-Set aus Glas": "Für gemütliche Abende auf Balkon und Terrasse. Im Winter machen sich die Windlichter genauso gut auf dem Tisch oder der Fensterbank.",
+        "Grillbesteck-Set im Koffer": "Für alle, die ihren Garten am liebsten mit Freunden und einem Grill teilen. Im Koffer bleibt das Besteck beisammen und lässt sich gut verstauen."
+      },
+      "faq": [
+        {
+          "frage": "Was schenkt man jemandem, der schon alles für den Garten hat?",
+          "antwort": "Dann lohnt sich ein Blick weg vom Werkzeug: Ein Futterhaus für Wildvögel, ein Windlicht-Set für die Terrasse oder eine Hängematte zum Ausruhen ergänzen fast jeden Garten. Auch gemeinsame Zeit, zum Beispiel ein Gutschein fürs Helfen beim Umgraben, kommt oft gut an."
+        },
+        {
+          "frage": "Welche Geschenke für Hobbygärtner gibt es unter 15 €?",
+          "antwort": "Unter 15 € passen zum Beispiel ein Kräutergarten-Anzuchtset für die Fensterbank oder ein Windlicht-Set aus Glas für Balkon und Terrasse. Beides ist auch ein nettes Mitbringsel zur Garteneinweihung."
+        },
+        {
+          "frage": "Was ist ein gutes Weihnachtsgeschenk für Gartenfreunde im Winter?",
+          "antwort": "Im Winter passt ein Futterhaus für Wildvögel, weil es sofort genutzt werden kann. Ein Gartenwerkzeug-Set oder ein Anzuchtset weckt dagegen die Vorfreude auf das Frühjahr, wenn die ersten Samen ausgesät werden."
+        },
+        {
+          "frage": "Was schenkt man Gartenfreunden, die nur einen Balkon haben?",
+          "antwort": "Achte auf Dinge, die wenig Platz brauchen: ein kleines Gartenwerkzeug-Set für Töpfe und Kästen, ein Kräutergarten-Anzuchtset oder Windlichter. Große Möbel wie eine Hängematte mit Gestell passen nur, wenn der Balkon wirklich geräumig ist."
+        }
+      ]
+    },
+    "foto_id": 2389940
   }
 ];

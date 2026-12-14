@@ -3952,5 +3952,72 @@ window.PRODUCTS = [
       "Für flache Muster und 3D-Bauten",
       "Viele Teile zum freien Bauen"
     ]
+  },
+  {
+    "title": "Gartenwerkzeug-Set",
+    "query": "Gartenwerkzeug Set Edelstahl Handschaufel",
+    "emoji": "🌱",
+    "category": "home",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "ostern",
+      "muttertag",
+      "vatertag"
+    ],
+    "badge": "Für Gartenfreunde",
+    "highlights": [
+      "Handwerkzeuge für Beet und Balkon",
+      "Zum Pflanzen, Lockern und Jäten",
+      "Gut zu verstauen"
+    ]
+  },
+  {
+    "title": "Futterhaus für Wildvögel",
+    "query": "Vogelfutterhaus Holz mit Ständer",
+    "emoji": "🐦",
+    "category": "pets",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "parents",
+      "kids"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Vögel beobachten",
+    "highlights": [
+      "Futterplatz für Gartenvögel",
+      "Dach schützt das Futter vor Regen",
+      "Für Garten oder Terrasse"
+    ]
+  },
+  {
+    "title": "Dip-Barren für zu Hause",
+    "query": "Dip Barren Set Fitness",
+    "emoji": "🤸",
+    "category": "sport",
+    "budget": "50to150",
+    "recipients": [
+      "household",
+      "teenager"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Training mit Körpergewicht",
+    "highlights": [
+      "Für Dips, Liegestütze und Rudern",
+      "Steht frei im Raum",
+      "Keine Wandmontage nötig"
+    ]
   }
 ];

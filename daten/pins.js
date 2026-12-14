@@ -2595,5 +2595,99 @@ window.PINS = [
       "Headset-Ständer für den Schreibtisch",
       "Gaming-Mauspad XXL"
     ]
+  },
+  {
+    "id": "2026-12-14-geschenke-fuer-gartenfreunde",
+    "datum": "2026-12-14",
+    "titel": "Geschenke für Gartenfreunde: Ideen zu Weihnachten für Hobbygärtner",
+    "beschreibung": "Du suchst Geschenke für Gartenfreunde oder ein Weihnachtsgeschenk für Hobbygärtner? Ein Futterhaus für Wildvögel bringt schon im Winter Leben in den Garten, ein Gartenwerkzeug-Set macht Vorfreude auf den Frühling. Alle Ideen für Garten, Balkon und Terrasse findest du auf der Seite. #gartenfreunde #hobbygärtner #weihnachtsgeschenke #werbung",
+    "emoji": "🌻",
+    "seite": "geschenke-fuer-gartenfreunde",
+    "filter": {},
+    "design": "d",
+    "foto": "vogel futterhaus winter",
+    "produkte": [
+      "Futterhaus für Wildvögel",
+      "Gartenwerkzeug-Set",
+      "Kräutergarten-Anzuchtset",
+      "Hängematte mit Gestell",
+      "Windlicht-Set aus Glas",
+      "Hängesessel"
+    ],
+    "foto_id": 4739268
+  },
+  {
+    "id": "2026-12-14-last-minute-papa-unter-50",
+    "datum": "2026-12-14",
+    "titel": "Last-Minute-Geschenke für Papa unter 50 €: Weihnachtsideen für Grill, Garten und Werkstatt",
+    "beschreibung": "Dir fehlt noch ein Weihnachtsgeschenk für Papa? Ein Multitool, ein Grillbesteck-Set im Koffer oder ein Gartenwerkzeug-Set sind praktische Geschenke für Papa, die er wirklich benutzt. Alle Last-Minute-Geschenke für Eltern nach Budget sortiert findest du auf der Seite. #geschenkefürpapa #weihnachtsgeschenke #lastminutegeschenke #werbung",
+    "emoji": "🎁",
+    "seite": "",
+    "filter": {
+      "recipient": "parents",
+      "budget": "15to50"
+    },
+    "design": "d",
+    "foto": "vater sohn weihnachten",
+    "produkte": [
+      "Multitool",
+      "Grillbesteck-Set im Koffer",
+      "Gartenwerkzeug-Set",
+      "Digitales Grillthermometer",
+      "Bartpflege-Set",
+      "Uhrenbox aus Holz"
+    ],
+    "foto_id": 557108
+  },
+  {
+    "id": "2026-12-14-weihnachtsgeschenke-eltern-hund-katze-bis-150",
+    "datum": "2026-12-14",
+    "titel": "Weihnachtsgeschenke für Eltern mit Hund oder Katze: größere Ideen bis 150 €",
+    "beschreibung": "Du suchst ein Weihnachtsgeschenk für Hundebesitzer oder Katzenliebhaber in der Familie? Ein Hundebett mit erhöhtem Rand, ein Katzen-Kratzbaum oder ein automatischer Futterspender sind größere Geschenke, die sich Geschwister gut teilen können. Alle Ideen für Tierfreunde findest du auf der Seite. #hundebesitzer #katzenliebhaber #weihnachtsgeschenke #werbung",
+    "emoji": "🐾",
+    "seite": "geschenke-fuer-tierfreunde",
+    "filter": {
+      "recipient": "parents",
+      "budget": "50to150"
+    },
+    "design": "d",
+    "foto": "hund katze zuhause",
+    "produkte": [
+      "Hundebett mit erhöhtem Rand",
+      "Katzen-Kratzbaum",
+      "Automatischer Futterspender"
+    ],
+    "foto_id": 962215
+  },
+  {
+    "id": "2026-12-14-home-workout-partner-bis-150",
+    "datum": "2026-12-14",
+    "titel": "Home Workout Geschenke bis 150 €: Ideen für Partner mit guten Vorsätzen",
+    "beschreibung": "Du suchst ein Home Workout Geschenk für den Partner oder die Partnerin? Dip-Barren für zu Hause, ein Fitness-Trampolin oder ein Standboxsack passen zu Weihnachten und zu guten Vorsätzen fürs neue Jahr. Alle Fitness-Geschenke nach Budget findest du auf der Seite. #homeworkout #fitnessgeschenke #gutevorsätze #werbung",
+    "emoji": "💪",
+    "seite": "home-training-geschenke",
+    "filter": {
+      "recipient": "household",
+      "budget": "50to150"
+    },
+    "design": "c",
+    "produkte": [
+      "Dip-Barren für zu Hause",
+      "Fitness-Trampolin für zu Hause",
+      "Standboxsack für zu Hause",
+      "Soft-Plyo-Box"
+    ]
+  },
+  {
+    "id": "2026-12-14-last-minute-kinder-technik",
+    "datum": "2026-12-14",
+    "titel": "Last-Minute-Geschenke für Kinder zu Weihnachten: Ideen für kleine Technik-Entdecker",
+    "beschreibung": "Du suchst noch ein Weihnachtsgeschenk für Kinder, die alles ausprobieren wollen? Eine digitale Kinderkamera, Walkie-Talkies oder ein programmierbarer Lernroboter laden zum Entdecken ein. Alle Geschenke für Kinder nach Budget findest du auf der Seite. #geschenkefürkinder #weihnachtsgeschenke #lastminutegeschenke #werbung",
+    "emoji": "🤖",
+    "seite": "geschenke-fuer-kinder",
+    "filter": {
+      "category": "tech"
+    },
+    "design": "b"
   }
 ];
