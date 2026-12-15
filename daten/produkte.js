@@ -4019,5 +4019,74 @@ window.PRODUCTS = [
       "Steht frei im Raum",
       "Keine Wandmontage nötig"
     ]
+  },
+  {
+    "title": "Handtuch-Set im Hotel-Look",
+    "query": "Handtuch Set Hotel weiß",
+    "emoji": "🛁",
+    "category": "home",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "valentinstag",
+      "muttertag"
+    ],
+    "badge": "Wie im Hotel",
+    "highlights": [
+      "Mehrere Handtücher in einem Set",
+      "Schlichter, einheitlicher Look",
+      "In vielen Farben erhältlich"
+    ]
+  },
+  {
+    "title": "Karierte Wohndecke",
+    "query": "Wohndecke kariert mit Fransen",
+    "emoji": "🧣",
+    "category": "home",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "parents",
+      "teenager"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "valentinstag",
+      "muttertag"
+    ],
+    "badge": "Für gemütliche Abende",
+    "highlights": [
+      "Klassisches Karomuster",
+      "Für Sofa, Sessel oder Bett",
+      "In vielen Farben erhältlich"
+    ]
+  },
+  {
+    "title": "Schlingentrainer für zu Hause",
+    "query": "Schlingentrainer mit Türanker",
+    "emoji": "🪢",
+    "category": "sport",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "teenager",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag"
+    ],
+    "badge": "Training mit Körpergewicht",
+    "highlights": [
+      "Verstellbare Gurte mit Griffen",
+      "Für viele Ganzkörper-Übungen",
+      "Klein zusammenpackbar"
+    ]
   }
 ];

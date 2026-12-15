@@ -2689,5 +2689,109 @@ window.PINS = [
       "category": "tech"
     },
     "design": "b"
+  },
+  {
+    "id": "2026-12-15-weihnachtsgeschenke-bruder",
+    "datum": "2026-12-15",
+    "titel": "Weihnachtsgeschenke für den Bruder: Ideen für Technik, Sport und Spieleabende",
+    "beschreibung": "Du suchst ein Weihnachtsgeschenk für den Bruder, der angeblich nichts braucht? Eine Retro-Spielkonsole mit Klassikern, ein wasserdichter Bluetooth-Lautsprecher oder ein Multitool sind Geschenke für Männer und Jugendliche, die im Alltag wirklich genutzt werden. Alle Ideen nach Budget sortiert findest du auf der Seite. #geschenkefürmänner #weihnachtsgeschenke #bruder #werbung",
+    "emoji": "🎁",
+    "seite": "geschenke-fuer-maenner",
+    "filter": {
+      "recipient": "teenager"
+    },
+    "design": "d",
+    "foto": "geschenkpapier pakete holz",
+    "produkte": [
+      "Retro-Spielkonsole mit Klassikern",
+      "Bluetooth-Lautsprecher wasserdicht",
+      "Multitool",
+      "Verstellbares Kurzhantel-Set",
+      "Powerbank 20.000 mAh",
+      "Aufladbare LED-Taschenlampe"
+    ],
+    "foto_id": 4659829
+  },
+  {
+    "id": "2026-12-15-kleine-geschenke-oma-opa",
+    "datum": "2026-12-15",
+    "titel": "Kleine Geschenke für Oma und Opa unter 15 €: Last-Minute-Ideen zu Weihnachten",
+    "beschreibung": "Dir fehlt noch ein kleines Weihnachtsgeschenk für Oma und Opa? Eine Wärmflasche mit Strickbezug, ein Puzzle mit 1000 Teilen oder ein Briefpapier-Set sind Last-Minute-Geschenke unter 15 €, über die sich Großeltern freuen können. Alle Ideen nach Budget sortiert findest du auf der Seite. #geschenkefüroma #geschenkefüropa #weihnachtsgeschenke #werbung",
+    "emoji": "👵",
+    "seite": "geschenke-fuer-eltern-und-grosseltern",
+    "filter": {
+      "budget": "under15"
+    },
+    "design": "d",
+    "foto": "tee kerzen weihnachten",
+    "produkte": [
+      "Wärmflasche mit Strickbezug",
+      "Puzzle 1000 Teile",
+      "Briefpapier-Set",
+      "Kräutergarten-Anzuchtset"
+    ],
+    "foto_id": 4637226
+  },
+  {
+    "id": "2026-12-15-geschenke-katzenbesitzer-eltern",
+    "datum": "2026-12-15",
+    "titel": "Geschenke für Katzenbesitzer zu Weihnachten: Ideen für Mama und Papa mit Katze",
+    "beschreibung": "Du suchst ein Geschenk für Katzenbesitzer in der Familie? Eine Katzen-Fensterliege, ein Fummelbrett für Katzen oder eine Tasse mit Katzenmotiv sind Weihnachtsgeschenke für Katzenliebhaber, von denen Mensch und Tier etwas haben. Alle Ideen nach Budget findest du auf der Seite. #katzenliebhaber #katzenbesitzer #weihnachtsgeschenke #werbung",
+    "emoji": "🐱",
+    "seite": "geschenke-fuer-katzenbesitzer",
+    "filter": {
+      "recipient": "parents"
+    },
+    "design": "d",
+    "foto": "katze kerzen gemütlich",
+    "produkte": [
+      "Katzen-Fensterliege",
+      "Fummelbrett für Katzen",
+      "Tasse mit Katzenmotiv",
+      "Katzen-Trinkbrunnen",
+      "Katzenhöhle zum Kuscheln",
+      "Kratzbrett aus Wellpappe"
+    ],
+    "foto_id": 4679798
+  },
+  {
+    "id": "2026-12-15-home-gym-geschenke-teenager-bis-150",
+    "datum": "2026-12-15",
+    "titel": "Home Gym Geschenke bis 150 €: Weihnachtsideen für sportliche Jugendliche",
+    "beschreibung": "Du suchst ein größeres Weihnachtsgeschenk für sportliche Jugendliche? Ein verstellbares Kurzhantel-Set, eine klappbare Hantelbank oder ein Standboxsack sind Home Gym Geschenke, die auch zu guten Vorsätzen fürs neue Jahr passen. Alle Fitness-Geschenke nach Budget findest du auf der Seite. #homegym #weihnachtsgeschenke #fitnessgeschenke #werbung",
+    "emoji": "🏋️",
+    "seite": "home-training-geschenke",
+    "filter": {
+      "recipient": "teenager",
+      "budget": "50to150"
+    },
+    "design": "c",
+    "produkte": [
+      "Verstellbares Kurzhantel-Set",
+      "Klappbare Hantelbank",
+      "Standboxsack für zu Hause",
+      "Dip-Barren für zu Hause",
+      "Mini-Stepper mit Expanderbändern"
+    ]
+  },
+  {
+    "id": "2026-12-15-geschenke-kaffeeliebhaber-partner",
+    "datum": "2026-12-15",
+    "titel": "Geschenke für Kaffeeliebhaber: Weihnachtsideen für Partner, Freundin und Freund",
+    "beschreibung": "Du suchst ein Geschenk für Kaffeeliebhaber, die ihren Kaffee gern selbst zubereiten? Eine Handkaffeemühle, eine French Press oder ein Espressokocher für den Herd sind Weihnachtsgeschenke für alle, die den Morgen gemütlich beginnen. Alle Ideen nach Budget sortiert findest du auf der Seite. #kaffeeliebhaber #weihnachtsgeschenke #kaffee #werbung",
+    "emoji": "☕",
+    "seite": "geschenke-fuer-kaffeeliebhaber",
+    "filter": {
+      "recipient": "household"
+    },
+    "design": "b",
+    "produkte": [
+      "Handkaffeemühle",
+      "French Press",
+      "Espressokocher für den Herd",
+      "Elektrischer Milchaufschäumer",
+      "Milchkännchen für Latte Art",
+      "Wasserkocher mit Temperaturwahl"
+    ]
   }
 ];
