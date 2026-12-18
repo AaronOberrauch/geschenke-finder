@@ -2793,5 +2793,114 @@ window.PINS = [
       "Milchkännchen für Latte Art",
       "Wasserkocher mit Temperaturwahl"
     ]
+  },
+  {
+    "id": "2026-12-18-last-minute-geschenke-schwester",
+    "datum": "2026-12-18",
+    "titel": "Last-Minute-Geschenke für die Schwester zu Weihnachten: Ideen unter 50 €",
+    "beschreibung": "Dir fehlt noch ein Weihnachtsgeschenk für die Schwester oder die beste Freundin? Ein flauschiger Bademantel, ein Wellness-Geschenkset oder Plüsch-Hausschuhe sind Last-Minute-Geschenke für Frauen, die gemütliche Abende lieben. Alle Ideen nach Budget sortiert findest du auf der Seite. #geschenkefürfrauen #weihnachtsgeschenke #schwester #werbung",
+    "emoji": "🎀",
+    "seite": "geschenke-fuer-frauen",
+    "filter": {
+      "recipient": "household",
+      "budget": "15to50"
+    },
+    "design": "d",
+    "foto": "freundinnen tee winter",
+    "produkte": [
+      "Flauschiger Bademantel",
+      "Wellness-Geschenkset",
+      "Plüsch-Hausschuhe",
+      "Duftkerzen-Set",
+      "Kuscheldecke mit Ärmeln",
+      "Schmuckkästchen"
+    ],
+    "foto_id": 1974841
+  },
+  {
+    "id": "2026-12-18-weihnachtsgeschenke-kinder-haustier",
+    "datum": "2026-12-18",
+    "titel": "Weihnachtsgeschenke für Kinder mit Haustier: Ideen für Katze, Kaninchen und Co.",
+    "beschreibung": "Dein Kind wünscht sich etwas für sein Haustier? Eine Katzenhöhle zum Kuscheln, ein Kuschelhaus für Meerschweinchen und Kaninchen oder ein Katzentunnel sind Weihnachtsgeschenke für Tierfreunde, mit denen Kinder und Tiere gemeinsam Spaß haben. Alle Haustier-Geschenke findest du auf der Seite. #haustiere #weihnachtsgeschenke #geschenkefürkinder #werbung",
+    "emoji": "🐰",
+    "seite": "weihnachtsgeschenke",
+    "filter": {
+      "category": "pets",
+      "recipient": "kids"
+    },
+    "design": "d",
+    "foto": "kind kaninchen",
+    "produkte": [
+      "Katzenhöhle zum Kuscheln",
+      "Kuschelhaus für Meerschweinchen und Kaninchen",
+      "Katzentunnel",
+      "Knabberspielzeug für Kleintiere",
+      "Interaktives Katzenspielzeug",
+      "Aquarium-Deko-Set"
+    ],
+    "foto_id": 9138810
+  },
+  {
+    "id": "2026-12-18-weihnachtsgeschenke-zuhause-bis-150",
+    "datum": "2026-12-18",
+    "titel": "Weihnachtsgeschenke fürs Zuhause bis 150 €: Ideen für gemütliche Feiertage",
+    "beschreibung": "Du suchst ein größeres Weihnachtsgeschenk für die Familie oder den Partner? Ein digitaler Bilderrahmen mit WLAN, eine elektrische Heizdecke oder ein Hängesessel machen das Zuhause im Winter noch gemütlicher. Alle Weihnachtsgeschenke nach Budget sortiert findest du auf der Seite. #weihnachtsgeschenke #gemütlich #geschenkideen #werbung",
+    "emoji": "🏡",
+    "seite": "weihnachtsgeschenke",
+    "filter": {
+      "category": "home",
+      "budget": "50to150"
+    },
+    "design": "b",
+    "produkte": [
+      "Digitaler Bilderrahmen mit WLAN",
+      "Elektrische Heizdecke",
+      "Hängesessel",
+      "Bestückter Werkzeugkoffer"
+    ]
+  },
+  {
+    "id": "2026-12-18-gute-vorsaetze-fitness-zu-hause-unter-50",
+    "datum": "2026-12-18",
+    "titel": "Gute Vorsätze für Fitness zu Hause: Geschenkideen unter 50 € fürs neue Jahr",
+    "beschreibung": "Du suchst ein Geschenk für jemanden mit guten Vorsätzen für Fitness zu Hause? Ein Schlingentrainer, ein Balance Board aus Holz oder eine rutschfeste Yogamatte passen zu Home Gym Geschenken, die auch in kleinen Wohnungen Platz finden. Alle Fitness-Geschenke nach Budget findest du auf der Seite. #homeworkout #gutevorsätze #fitnessgeschenke #werbung",
+    "emoji": "🧘",
+    "seite": "home-training-geschenke",
+    "filter": {
+      "recipient": "household",
+      "budget": "15to50"
+    },
+    "design": "d",
+    "foto": "yoga wohnzimmer",
+    "produkte": [
+      "Schlingentrainer für zu Hause",
+      "Balance Board aus Holz",
+      "Yogamatte rutschfest",
+      "Gewichtsweste",
+      "Gymnastikball",
+      "Aerobic-Stepper höhenverstellbar"
+    ],
+    "foto_id": 1840858
+  },
+  {
+    "id": "2026-12-18-last-minute-geschenke-hobbybaecker-unter-50",
+    "datum": "2026-12-18",
+    "titel": "Last-Minute-Geschenke für Hobbybäcker zu Weihnachten: Ideen unter 50 €",
+    "beschreibung": "Dir fehlt noch ein Weihnachtsgeschenk für jemanden, der gerne backt? Ein Gärkörbchen-Set für Brot, eine Gebäckpresse für Spritzgebäck oder ein Pizzastein für den Backofen sind Geschenke für Hobbybäcker, die nach den Feiertagen weiter Freude machen. Alle Ideen nach Budget findest du auf der Seite. #hobbybäcker #backen #weihnachtsgeschenke #werbung",
+    "emoji": "🥖",
+    "seite": "geschenke-fuer-hobbybaecker",
+    "filter": {
+      "budget": "15to50"
+    },
+    "design": "d",
+    "foto": "mehl teig backen",
+    "produkte": [
+      "Gärkörbchen-Set für Brot",
+      "Gebäckpresse für Spritzgebäck",
+      "Pizzastein für den Backofen",
+      "Waffeleisen",
+      "Rezeptbuch zum Selbstschreiben"
+    ],
+    "foto_id": 599521
   }
 ];

@@ -4088,5 +4088,76 @@ window.PRODUCTS = [
       "Für viele Ganzkörper-Übungen",
       "Klein zusammenpackbar"
     ]
+  },
+  {
+    "title": "Yoga-Block-Set mit Gurt",
+    "query": "Yoga Block Set mit Gurt",
+    "emoji": "🧘",
+    "category": "sport",
+    "budget": "under15",
+    "recipients": [
+      "household",
+      "teenager",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "wichteln"
+    ],
+    "badge": "Für Yoga zu Hause",
+    "highlights": [
+      "Zwei Blöcke und ein Gurt im Set",
+      "Leicht und handlich",
+      "Für Dehn- und Yoga-Übungen"
+    ]
+  },
+  {
+    "title": "Karaffe mit Glas für den Nachttisch",
+    "query": "Nachttisch Karaffe mit Glas",
+    "emoji": "🫗",
+    "category": "home",
+    "budget": "15to50",
+    "recipients": [
+      "household",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "valentinstag",
+      "muttertag"
+    ],
+    "badge": "Fürs Schlafzimmer",
+    "highlights": [
+      "Glas dient als Deckel",
+      "Wasser griffbereit am Bett",
+      "Schlichtes Design"
+    ]
+  },
+  {
+    "title": "Samtkissenbezug mit Fransen",
+    "query": "Samt Kissenbezug Fransen",
+    "emoji": "🛋️",
+    "category": "home",
+    "budget": "under15",
+    "recipients": [
+      "household",
+      "teenager",
+      "parents"
+    ],
+    "occasions": [
+      "weihnachten",
+      "geburtstag",
+      "valentinstag",
+      "muttertag",
+      "wichteln"
+    ],
+    "badge": "Für gemütliche Abende",
+    "highlights": [
+      "Weicher Samt-Stoff",
+      "Dekorative Fransen am Rand",
+      "In vielen Farben erhältlich"
+    ]
   }
 ];
